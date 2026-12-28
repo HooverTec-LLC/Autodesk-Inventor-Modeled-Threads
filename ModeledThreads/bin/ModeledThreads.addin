@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Addin Type="Standard">
+  <ClassId>{6D0B5C1E-3A0F-4B57-9C39-7B1C8F2E4A61}</ClassId>
+  <ClientId>{6D0B5C1E-3A0F-4B57-9C39-7B1C8F2E4A61}</ClientId>
+  <DisplayName>Modeled Threads</DisplayName>
+  <Description>Cuts real helical threads in tapped holes and on shafts</Description>
+  <Assembly>ModeledThreads\ModeledThreads.dll</Assembly>
+  <LoadOnStartUp>1</LoadOnStartUp>
+  <UserUnloadable>1</UserUnloadable>
+  <Hidden>0</Hidden>
+  <SupportedSoftwareVersionGreaterThan>29..</SupportedSoftwareVersionGreaterThan>
+  <DataVersion>1</DataVersion>
+  <UserInterfaceVersion>1</UserInterfaceVersion>
+</Addin>

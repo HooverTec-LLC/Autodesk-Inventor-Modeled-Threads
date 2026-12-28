@@ -28,10 +28,11 @@ Plain holes and shafts work too: pick the face and choose the thread in the dial
 
 ## Install, update, remove
 
-Close Inventor, then in PowerShell from this folder:
+The compiled add-in is in `bin`, so there is nothing to build. Close Inventor, then in PowerShell from this folder:
 
-    powershell -ExecutionPolicy Bypass -File .\build.ps1
     powershell -ExecutionPolicy Bypass -File .\install.ps1 -Version 2027
     powershell -ExecutionPolicy Bypass -File .\install.ps1 -Version 2027 -Uninstall
 
-The build uses the C# compiler included in Windows. For Inventor 2026 use `-Version 2026`.
+For Inventor 2026 use `-Version 2026`.
+
+After changing the source, run `build.ps1` the same way before installing, and commit the new `bin` files with your change. The build uses the C# compiler included in Windows.
